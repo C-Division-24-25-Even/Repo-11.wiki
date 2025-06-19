@@ -6,6 +6,8 @@
 
 ![401818732-68e1ea9d-42e4-4309-a95c-093ea764fff5](https://github.com/user-attachments/assets/d8b2d898-56e2-49fb-8978-b47b1ef4aff6)
 
+**Justification for Material used**
+
 1. Acrylic
 Moderate embodied energy: Production requires energy for polymerization and shaping, but less than glass.
 Lightweight: Reduces transportation energy costs.
